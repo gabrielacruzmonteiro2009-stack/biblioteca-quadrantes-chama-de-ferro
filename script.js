@@ -1,3 +1,5 @@
+// Módulo de cadastro, edição, exclusão e persistência no localStorage
+
 const CHAVE_STORAGE = "biblioteca_quadrantes_livros_v3";
 
 const LIVROS_INICIAIS = [
